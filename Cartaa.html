@@ -1,0 +1,126 @@
+<style>
+  body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(#ffb6c1, #ffc0cb);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+  }
+
+  .caja {
+    background: #fffafc;
+    padding: 35px;
+    border-radius: 20px;
+    width: 320px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.25);
+    border: 3px solid #ff9eb5;
+  }
+
+  #carta {
+    display: none;
+    background: linear-gradient(#fff0f5, #ffffff);
+  }
+
+  #carta h2 {
+    font-size: 26px;
+    color: #d6336c;
+    margin-bottom: 15px;
+    position: relative;
+  }
+
+  #carta h2::after {
+    content: "❤ ❤ ❤";
+    display: block;
+    font-size: 14px;
+    color: #ff6f91;
+    margin-top: 5px;
+  }
+
+  #carta p {
+    text-align: justify;
+    line-height: 1.6;
+    color: #5a2a3a;
+    margin-bottom: 12px;
+  }
+
+  input, button {
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+  }
+
+  button {
+    background: linear-gradient(#ff9eb5, #ff6f91);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+  button:hover {
+    opacity: 0.9;
+  }
+/* Contenedor especial para el texto de la carta */
+.contenido-carta {
+  max-height: 55vh;      /* Altura máxima según la pantalla */
+  overflow-y: auto;      /* Activa el desplazamiento */
+  padding-right: 5px;
+}
+
+/* Estilo del scroll (opcional, solo en navegadores compatibles) */
+.contenido-carta::-webkit-scrollbar {
+  width: 6px;
+}
+.contenido-carta::-webkit-scrollbar-thumb {
+  background: #ff9eb5;
+  border-radius: 10px;
+}
+
+</style>
+</head>
+<body>
+
+<div class="caja" id="login">
+  <h2>Carta para mi dulce chicoo </h2>
+  <p>Solo alguien especial puede abrirla…</p>
+  <input type="password" id="clave" placeholder="Contraseña">
+  <br>
+  <button onclick="abrirCarta()">Abrir carta?</button>
+  <p id="error" style="color:red;"></p>
+</div>
+
+<div class="caja" id="carta">
+  <h2>Para ti </h2>
+  <p>
+ Hola mi amorshitoo sabes estos dias han sido muy duros para ambos y lo se, no sabes cuanto te agradezco que sigas conmigo apesar de todo tratas de hacerme sentir amado y seguro incluso me cuidas y te preocupas por mi no sabes cuanto te agradezco.
+
+  </p>
+  <p>Eres un gran chhico lo digo de corazon, eres lindo y no solo en apariencia mas que eso para mi eres mas que una simple cara bonita me gusta mas tu personaliad es tan unica y encantadora la misma personaliad que en un inicio me hizo amarte desde el comienzo.</p>
+
+  <p>Siento que jamas podria aburrirme de ti, aun que haya dias dificiles para ambos voy a seguir amandote aunque haya algunos problemas entre ambos eso no va a ser capaz de cambiar lo que yo siento por ti, estoy segurisimo de que te amo y deseo poder crear un futuro donde ambos estemos juntos mas que a nada en mi vida.</p>
+
+  <p>Sere sincero adoro mucho la forma en la que me haces sentir cada que me dices cosas lindas jamas habia sentido todo lo que siento contigo estoy segurisimo de que a esto se le puede llamar amor, en verdad deseo que tu seas la primera y la ultima persona que me haga sentir asi porque no me imagino con nadie mas que no seas tu ahora. </p>
+
+  <p>Te amo con toda mi alma, quiero que mi amor por ti sea tan eterno como el aire que respiramos...no mas eterno que el aire mismo. </p>
+</div>
+</div>
+
+<script>
+  function abrirCarta() {
+    let clave = document.getElementById("clave").value;
+    let correcta = "lechugita";
+
+    if (clave === correcta) {
+      document.getElementById("login").style.display = "none";
+      document.getElementById("carta").style.display = "block";
+    } else {
+      document.getElementById("error").textContent = "Esa no es la clave de mi corazón 💔";
+    }
+  }
+</script>
+
+</body>
+</html>
